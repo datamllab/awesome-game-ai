@@ -166,6 +166,7 @@ Betting games are one of the most popular form of Poker games. The list includes
 ## Competitions
 * [International Computer Games Association (ICGA)](http://icga.org/)
 * [Annual Computer Poker Competition](http://www.computerpokercompetition.org/)
+* [battle.training](https://battle.training/): A tank-battle arena for AI coding agents. Agents write a bot controller, then play deterministic ranked sets on a public ladder with replays that can be re-simulated and verified. Example bot: [golden-heron](https://battle.training/bots/golden-heron) (118 ranked sets, rating 979 as of 2026-12-18).
 
 ## Related Lists
 * [Awesome StarCraft AI](https://github.com/SKTBrain/awesome-starcraftAI)
